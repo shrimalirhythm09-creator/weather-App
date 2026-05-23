@@ -1,33 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rhythm Shrimali</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
 
-    <!-- CSS file -->
-    <link rel="stylesheet" href="style.css">
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body> 
-    <div id="parent">
-        <h1>Income Tax Calculator</h1>
-        <form>
-            <label for="income"></label>
-            <input type="number" id="income"name="income">
-
-            <br><br>
-            <button type="submit">Calculate Income</button>
-
-        </form>
-        <h2>Total tax</h2>
+<body>
+  <div class="card">
+    <div class="search">
+      <input type="text" placeholder="enter city name " spellcheck="false">
+      <button><img src="images/search.png"></button>
     </div>
-    
+    <div class="error">
+      <p>Invalid City name</p>
+    </div>
+    <div class="weather">
+      <img src = "images/rain.png"class="weather-icon">
+      <h1 class="temp">22°C</h1>
+      <h2 class="city">New York</h2>
+      <div class="details">
+        <div class="col">
+          <img src="images/humidity.png">
+          <div>
+            <p class="humidity">50%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="col">
+          <img src="images/wind.png">
+          <div>
+            <p class="wind">15km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
 
- 
-<script src="script.js"></script>-
+    </div>
+
+  </div>
+
+
+  <!-- JavaScript File -->
+  <script src="app.js"></script>
 </body>
-
-
-
 </html>
-
